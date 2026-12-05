@@ -1,6 +1,6 @@
 # Multi-Region Observability Platform: Network Layer
 
-This is the network layer for a central platform where internal teams review and rate events from edge devices. The catch is that the event data lives in separate regional AWS stacks (US, EU, CA and APAC) and has to stay there for data-residency reasons. So the question is how to give one central API access to all of it without moving any of it.
+This is the network layer for a central platform where internal teams review and rate events from edge devices. The catch is that the event data lives in separate regional AWS stacks (US, EU, CA and APAC) and has to stay there for data-residency reasons. 
 
 ## Scope and how to review this
 
@@ -43,7 +43,7 @@ A few decisions shape everything else:
 - **Six nines is split in two.** The platform targets 99.9999% by running both hubs at once and retrying on the other hub when one fails. Each region's data gets its own 99.99% target, because EU data can't be more available than the EU infrastructure it's required to live on. [ADR-0003](docs/adr/0003-six-nines-scope.md) explains the reasoning.
 - **Monitoring works around a gap in AWS.** VPC peering doesn't publish any CloudWatch metrics, so a probe tests every hub-to-region path every 10 seconds. Alerts are correlated, so on-call gets one page saying "EU is unreachable" instead of eight separate alarms.
 
-## Where to find each part of the brief
+## Where to find each part
 
 | Requirement | Where |
 |---|---|
