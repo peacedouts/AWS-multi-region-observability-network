@@ -4,7 +4,9 @@ This is the network layer for a central platform where internal teams review and
 
 ## Scope and how to review this
 
-The brief asked for a network design, a basic Terraform module structure, VPC creation and peering code, and a monitoring approach. That core is here:
+Network design, a basic Terraform module structure, VPC creation and peering code, and a monitoring approach. 
+
+Below:
 
 - **[The design doc](docs/architecture.md)**, with the diagrams and the reasoning behind each decision. Start here. A glossary of terms and acronyms is at the end.
 - **[The monitoring doc](docs/monitoring.md)**, covering which metrics matter and how alerting works
