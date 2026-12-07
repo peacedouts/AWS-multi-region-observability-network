@@ -16,7 +16,6 @@ Below:
 
 Everything else is supporting work that shows how this would run in production, and it's safe to skim: the probe and alerting modules that implement the monitoring doc, the security groups, the SCPs and change guardrails, the deployer IAM role, the CI checks, the tests, [deployment.md](docs/deployment.md) and the [ADRs](docs/adr).
 
-test
 
 ## How it works
 
